@@ -24,5 +24,3 @@ The published report also includes:
 ## Files
 
 - [`AriellaYavno-ConsumerProductsSalesReportExcel.pdf`](AriellaYavno-ConsumerProductsSalesReportExcel.pdf) — exported report pages, including the lookup dashboard and summary charts
-
-The original `.xlsx` workbook can be added to this folder once it is uploaded.
