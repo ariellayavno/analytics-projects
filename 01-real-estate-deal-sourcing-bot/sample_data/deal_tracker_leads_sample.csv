@@ -1,0 +1,3 @@
+Lead ID,Date Added,Property Address,City,State,Zip,Owner Name,Phone,Lead Source,Beds,Baths,Sq Ft,Year Built,Condition,Motivation (1-5),Asking Price,ARV,Est. Repairs,Wholesale Fee,MAO,Offer Amount,Offer Date,Offer Status,Counter Amount,Last Contact Date,Next Follow-Up Date,Days Since Contact,Notes
+SYN-001,12/01/2026,100 Example Ave,Tampa,FL,33604,Example Owner A,(813) 555-0100,FSBO,3,2,1400,1978,Needs Work,4,210000,280000,56000,10000,130000,,,Not Contacted,,,,,"SYNTHETIC sample lead for schema demo. Not a real property or owner."
+SYN-002,12/01/2026,75 Demo Oak Dr,Lakeland,FL,33803,Example Owner C,(863) 555-0103,FSBO,4,2,1650,1984,Fair,3,189000,255000,66000,10000,102500,,,Not Contacted,,,,,"SYNTHETIC sample lead for schema demo. Not a real property or owner."

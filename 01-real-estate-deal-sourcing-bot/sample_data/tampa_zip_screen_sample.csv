@@ -1,0 +1,5 @@
+zip,city,county,median_sale_sep2026,sale_yoy_pct,zhvi,days_to_contract,months_supply,closings,pct_above_list,pct_price_cut,median_year_built,vacancy_pct,renter_pct,score,source
+33604,Tampa,Hillsborough,350000,1.2,312000,63,5.2,143,18.0,29.0,1963,8.4,41.0,82,SYNTHETIC sample row matching schema; not a live market extract
+33714,St. Petersburg,Pinellas,325000,-0.8,298000,49,4.5,67,22.0,21.0,1968,7.1,38.0,79,SYNTHETIC sample row matching schema; not a live market extract
+34652,New Port Richey,Pasco,236000,2.4,221000,80,7.3,168,11.0,33.0,1976,12.6,35.0,76,SYNTHETIC sample row matching schema; not a live market extract
+33803,Lakeland,Polk,301000,0.5,274000,62,5.0,88,14.0,27.0,1973,9.8,36.0,74,SYNTHETIC sample row matching schema; not a live market extract
