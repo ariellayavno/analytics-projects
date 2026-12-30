@@ -6,7 +6,7 @@ University of South Florida (USF) Business Analytics & Information Systems (BAIS
 
 ## Skills
 
-Excel · SQL · MySQL · Databricks · Tableau · Power BI · Python · Google Workspace · AI tools
+Excel · SQL · Databricks · Tableau · Power BI · Google Workspace · AI tools
 
 ## Projects
 
