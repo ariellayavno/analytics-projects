@@ -25,5 +25,3 @@ Sales and profitability analysis combining spreadsheet/Tableau presentation work
 - Profit-margin analysis averaging **~38%** (notebook mean **37.95%**, median **38.14%**)
 - Histogram range about **33% to 42%**
 - Recommendations: renegotiate cost on low-margin items such as FRT-APO, consider price tests on steady low-margin demand, and promote or bundle higher-margin items such as FRT-JAU
-
-The source CSVs / Excel files used in Colab are not stored in this repository. The notebooks still show the cleaning steps, calculations, charts, and written recommendations.
