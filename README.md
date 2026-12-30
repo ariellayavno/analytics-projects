@@ -1,6 +1,6 @@
 # Ariella Yavno — Analytics Portfolio
 
-University of South Florida (USF) Business Analytics & Information Systems (BAIS) graduate based in St. Petersburg / Tampa Bay, FL. Targeting entry-level **Data Analyst**, **Business Analyst**, **BI/Reporting Analyst**, and **Operations Analyst** roles.
+University of South Florida (USF) Business Analytics & Information Systems (BAIS) graduate based in St. Petersburg / Tampa Bay, FL. Targeting entry-level **Business Analyst**, **BI/Reporting Analyst**, and **Operations Analyst** roles.
 
 **LinkedIn:** [linkedin.com/in/ariellayavno](https://linkedin.com/in/ariellayavno)
 
