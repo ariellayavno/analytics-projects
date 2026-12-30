@@ -1,0 +1,103 @@
+Column schemas only. No data rows are included. Generate synthetic data for public samples.
+
+=== Wholesaling Deal Tracker ===
+[Dashboard]
+Layout: dashboard metrics and breakdowns (labels only)
+A1: WHOLESALING DASHBOARD – Ariella Yavno
+A3: KEY METRICS
+A4: Total Leads
+A5: Offers Made (offer amount entered)
+A6: Offers Above MAO
+A7: Follow-Ups Overdue
+A8: Deals Under Contract (active)
+A9: Deals Closed
+A10: Total Assignment Fees (closed)
+A11: Average Fee (closed)
+A12: Pipeline Fees (active contracts)
+A13: Lead → Contract Rate
+D3: LEADS BY STATUS
+D4: Status
+D5: Not Contacted
+D6: Texted
+D7: Responded
+D8: Negotiating
+D9: Offer Made
+D10: Countered
+D11: Under Contract
+D12: Assigned
+D13: Closed
+D14: Dead
+D16: LEADS BY SOURCE
+D17: Source
+D18: Absentee
+D19: Vacant
+D20: Pre-foreclosure
+D21: Probate
+D22: Tax Delinquent
+D23: Tired Landlord
+D24: Expired Listing
+D25: Code Violation
+D26: Driving for Dollars
+D27: Referral
+D28: Other
+E4: Count
+E17: Count
+
+[Leads & Offers]
+Lead ID,Date Added,Property Address,City,State,Zip,Owner Name,Phone,Lead Source,Beds,Baths,Sq Ft,Year Built,Condition,Motivation (1-5),Asking Price,ARV,Est. Repairs,Wholesale Fee,MAO,Offer Amount,Offer Date,Offer Status,Counter Amount,Last Contact Date,Next Follow-Up Date,Days Since Contact,Notes
+
+[Under Contract]
+Lead ID,Address,Contract Price,Contract Date,Earnest Money,Inspection Period End,Closing Date,Days to Inspection Deadline,Title Company,Assignment or Double Close,Buyer Assigned,Assignment Fee,Status
+
+[Cash Buyers]
+Name,Company/LLC,Phone,Email,Target Areas,Property Types,Price Range,Rehab Level,Proof of Funds (Y/N),Last Purchase,Deals Done With Me,Notes
+
+[Deal Analyzer]
+Layout: input and calculated fields (labels only)
+A1: DEAL ANALYZER – one-deal calculator
+A2: Green = your inputs. Blue = calculated. Numbers shown are EXAMPLES – overwrite them.
+A4: INPUTS
+A5: Property Address
+A6: Subject Sq Ft
+A7: ARV override (leave blank to use comps)
+A8: Est. Repairs
+A9: Wholesale Fee
+A10: % Rule
+A12: RESULTS
+A13: ARV from comps (avg $/sqft × subject sq ft)
+A14: ARV used
+A15: MAO = ARV × % − Repairs − Fee
+A17: OFFER SUGGESTIONS
+A18: Low (opening offer)
+A19: Mid (target)
+A20: High (walk-away = MAO)
+A22: COMPARABLE SALES (3–5 comps)
+A23: Comp Address
+
+[Settings]
+Layout: input and calculated fields (labels only)
+A1: SETTINGS
+A3: MAO % (rule)
+A4: Follow-up cadence (days)
+A6: DROPDOWN LISTS – add or edit items in the cream cells (keep each list in its own column, no gaps)
+A7: LeadSource
+A8: Absentee
+A9: Vacant
+A10: Pre-foreclosure
+A11: Probate
+A12: Tax Delinquent
+A13: Tired Landlord
+A14: Expired Listing
+A15: Code Violation
+A16: Driving for Dollars
+A17: Referral
+A18: Other
+
+=== FSBO Screen – Florida ===
+zpid,address,city/county,zip,type,beds,baths,sqft,year built,asking,ARV estimate,ARV source(s),repair tier & estimate,MAO,asking/ARV %,asking-MAO gap,verdict,reason,url,rank,year_built_source,repair_cost,pa_parcel,pa_use_code,pa_owner,owner_mailing,owner_status,pa_sqft,pa_bd_ba,last_sales,pa_just_value
+
+=== Tampa Zip Screen All ===
+zip,city,county,median_sale_sep2026,sale_yoy_pct,zhvi,days_to_contract,months_supply,closings,pct_above_list,pct_price_cut,median_year_built,vacancy_pct,renter_pct,score,source
+
+=== Tampa Cash Buyers ===
+Name,Type,Website,Public Phone,Public Email,Areas/Focus,Source URL,Notes
