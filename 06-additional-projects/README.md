@@ -1,6 +1,6 @@
 # Other Resume Projects & Awards
 
-These resume items are part of the portfolio. Source files can be dropped into this folder when they are ready to publish.
+These resume items are part of the portfolio. 
 
 ## 1st Place — St. John's University Johnny Business Pitch Competition (2022)
 
