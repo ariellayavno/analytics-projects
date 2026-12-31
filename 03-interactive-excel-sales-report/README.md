@@ -1,7 +1,7 @@
 # Interactive Excel Sales Report (Goal vs. Actual)
 
 **Tools:** Microsoft Excel  
-**Hosted report:** [https://tinyurl.com/5t4ew9ct](https://tinyurl.com/5t4ew9ct)
+**Report:** [View the full report (PDF)](AriellaYavno-ConsumerProductsSalesReportExcel.pdf)
 
 Interactive consumer-products sales workbook with an item-code lookup and department / quarter summaries.
 

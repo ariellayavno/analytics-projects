@@ -2,7 +2,7 @@
 
 **Tools:** Google Colab, Tableau  
 **Course:** USF CAI3801, Spring 2025  
-**Hosted report:** [https://tinyurl.com/4u47238f](https://tinyurl.com/4u47238f)
+**Report:** [View the full report (PDF)](AriellaYavno-FinalBusinessAnalyticsProjectReport.pdf)
 
 Final business analytics project on marketing and sales performance. The work asks which countries and products drive sales and profit, how monthly trends differ by product, what near-term profit looks like, and how discount changes would affect profitability.
 
