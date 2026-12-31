@@ -8,12 +8,12 @@ First-place finish in the 2022 Johnny Business Pitch Competition at St. John's U
 
 ## Excel Inventory System
 
-Excel inventory-tracking project. Workbook and documentation can be added here.
+Excel inventory-tracking project. 
 
 ## Excel Nutrition Tracker
 
-Excel nutrition-tracking project. Workbook and documentation can be added here.
+Excel nutrition-tracking project. 
 
 ## MySQL Catalog Database
 
-MySQL catalog database project. Schema, sample queries, and documentation can be added here.
+MySQL catalog database project. 
